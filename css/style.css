@@ -414,6 +414,9 @@ nav .search-wrapper a {
 
 .slide-wrapper {
   width: 200px;
+  margin: 4px;
+
+  flex: 1 1 auto;
 }
 
 
@@ -562,11 +565,11 @@ nav .search-wrapper a {
   flex-wrap: wrap;
   flex-direction: row;
 
-  gap: 4em;
+  gap: 0em;
 
   width: 80vw;
 
-  margin-top: 84px;
+  margin-top: 0px;
 }
 
 /* footer */
