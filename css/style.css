@@ -6,15 +6,15 @@
   --font-primary: 1em "Open-sans", sans-serif;
 
   --bg-color-main: #FDF3E6;
-  --bg-color-gray: #dddddd;
+  --bg-color-gray: #FEEE48;
   --bg-color-nav: #1E1D1E;
   --bg-color-nav-hover: #FDF3E6;
   --bg-color-annoybar: #1E1D1E;
 
   --primary-color: #B7F344;
 
-  --alert-color: rgba(255, 102, 102, 0.3);
-  --alert-color-opaque: rgb(255, 0, 38);
+  --alert-color: #FC542D;
+  --alert-color-opaque: #FDF3E6;
 
   --text-color-nav-hover: #1E1D1E;
   --text-color-dark: #1E1D1E;
