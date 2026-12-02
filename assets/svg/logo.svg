@@ -1,73 +1,7 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
-<svg
-   width="80mm"
-   height="80mm"
-   viewBox="0 0 80 80"
-   version="1.1"
-   id="svg1"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview1"
-     pagecolor="#ffffff"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:document-units="mm">
-    <inkscape:page
-       x="0"
-       y="0"
-       width="80"
-       height="80"
-       id="page2"
-       margin="0"
-       bleed="0" />
-  </sodipodi:namedview>
-  <defs
-     id="defs1" />
-  <g
-     inkscape:label="Layer 1"
-     inkscape:groupmode="layer"
-     id="layer1"
-     transform="translate(-29.388823,-46.330618)">
-    <rect
-       style="fill:#f33232;fill-opacity:1;stroke-width:0.635"
-       id="rect1"
-       width="80"
-       height="80"
-       x="29.388823"
-       y="46.330616"
-       ry="8.1251459"
-       inkscape:export-filename="logo.svg"
-       inkscape:export-xdpi="96"
-       inkscape:export-ydpi="96" />
-    <text
-       xml:space="preserve"
-       style="font-style:italic;font-weight:bold;font-size:29.8249px;line-height:0.8;font-family:'Playfair Display';-inkscape-font-specification:'Playfair Display Bold Italic';writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke-width:0.38902"
-       x="42.188366"
-       y="85.568558"
-       id="text1"><tspan
-         sodipodi:role="line"
-         id="tspan1"
-         style="line-height:0.8;fill:#ffffff;fill-opacity:1;stroke-width:0.38902"
-         x="42.188366"
-         y="85.568558">fuck</tspan><tspan
-         sodipodi:role="line"
-         style="line-height:0.8;fill:#ffffff;fill-opacity:1;stroke-width:0.38902"
-         x="42.188366"
-         y="109.42847"
-         id="tspan2">AI</tspan></text>
-    <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:4.935;stroke-dasharray:none;stroke-opacity:1"
-       d="M 34.402211,112.62835 C 94.822175,77.275318 96.71828,112.43977 96.71828,112.43977"
-       id="path2"
-       sodipodi:nodetypes="cc" />
-  </g>
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M64.5884 40.9948V54.0114H49.5884V80.2926H30.1431V54.0114H15.1431V40.9948H64.5884Z" fill="#B7F344"/>
+<path d="M113.693 40.9948V52.3131H86.7757V56.4508H107.304V64.5895H86.7757V68.9742H113.831V80.2926H67.303V40.9948H113.693Z" fill="#B7F344"/>
+<path d="M142.742 40.9948L150.575 60.4244L158.436 40.9948H184.381V80.2926H166.103L166.186 53.8746L155.936 80.2926H143.769L133.547 53.8746L133.602 80.2926H116.658V40.9948H142.742Z" fill="#B7F344"/>
+<path d="M75.8688 93.6486C93.0376 93.6486 101.668 102.162 101.668 116.559V117.228C101.668 131.624 93.0376 140.183 75.8688 140.183H47.2253V157.566H15.6432V93.6486H75.8688ZM47.2253 112.816V124.939H63.0836C67.6015 124.939 70.0856 122.487 70.0856 119.1V118.565C70.0854 115.267 67.6013 112.816 63.0836 112.816H47.2253Z" fill="#B7F344"/>
+<path d="M184.382 93.6487V114.821H159.983V157.566H128.356V114.821H103.959V93.6487H184.382Z" fill="#B7F344"/>
 </svg>
