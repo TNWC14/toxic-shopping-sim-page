@@ -425,12 +425,14 @@ nav .search-wrapper a {
   padding: 0 !important;
 
   display: flex;
+  flex: 1 1 auto;
 }
 
 .slide-top img {
   border-radius: 12px;
 
   object-fit: cover;
+  flex: 1 1 auto;
 }
 
 .slide-header {
