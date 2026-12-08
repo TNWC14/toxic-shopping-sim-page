@@ -247,7 +247,7 @@ nav .search-wrapper a {
 /* annoy bar */
 
 .ab-wrapper {
-  padding-top: 84px;
+  padding-top: 104px;
   padding-bottom: 12px;
 
   display: flex;
@@ -312,6 +312,7 @@ nav .search-wrapper a {
   width: 100%;
 
   margin-top: 12px;
+  min-height: 120px;
 }
 
 .sn-header {
@@ -326,6 +327,7 @@ nav .search-wrapper a {
   box-sizing: border-box;
 
   width: 80vw;
+  min-height: 60px;
 
   padding-left: 18px;
   padding-right: 18px;
@@ -337,6 +339,7 @@ nav .search-wrapper a {
   color: var(--text-color-dark);
 
   text-decoration: none;
+
 }
 
 .sn-header-wrapper-right {
@@ -370,6 +373,8 @@ nav .search-wrapper a {
 
   padding-left: 18px;
   padding-right: 18px;
+
+  min-height: 60px;
 }
 
 .sn-body-wrapper-left {
@@ -420,7 +425,7 @@ nav .search-wrapper a {
   align-items: center;
 }
 
-.alert-wrapper h3 {
+.alert-wrapper {
   color: var(--alert-color-opaque);
 }
 
@@ -633,6 +638,8 @@ nav .search-wrapper a {
   justify-content: space-between;
 
   width: 80vw;
+  
+  bottom: 0;
 }
 
 .footer-row {
