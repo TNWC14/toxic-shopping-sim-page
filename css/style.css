@@ -293,10 +293,6 @@ nav .search-wrapper a {
   justify-content: center;
 }
 
-.nb-logo {
-  margin-right: 20px;
-}
-
 /* annoy bar */
 
 .ab-wrapper {
@@ -760,4 +756,18 @@ nav .search-wrapper a {
 .centered {
   justify-content: center;
   align-items: center;
+}
+
+/* unset */
+
+.unset-none {
+  background-color: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.unset-none:hover {
+  background-color: var(--bg-color-navbar) !important;
+  padding: 0 !important;
+  margin: 0 !important;
 }

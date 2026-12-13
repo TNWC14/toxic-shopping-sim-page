@@ -15,16 +15,16 @@
 
 		<div class="nb-wrapper">
 			<nav class="navbar">
-				<img src="./assets/svg/logo.svg" width="50" height="50" alt="logo" class="nb-logo">
-				<a href="#">Best-selling</a>
-				<a href="#">Highest Rated</a>
+				<a href="./index.html" class="unset-none"><img src="./assets/svg/logo.svg" width="50" height="50" alt="logo" class="nb-logo"></a>
+				<a href="./index.html" data-bs-toggle="tooltip" title="Pointless search filtering giving illusion of quality/choice">Best-selling</a>
+				<a href="./index.html" data-bs-toggle="tooltip" title="Pointless search filtering giving illusion of quality/choice">Highest Rated</a>
 				<div class="search-wrapper">
 					<input type="search" class="search" placeholder="Can't find what you need?" id="search-field">
 					<a href="#" class="sort" data-sort="slide-desc"><i data-feather="search" class="search-icon"></i></a>
 				</div>
 				<a href="#" class="sign-up-now" data-bs-toggle="modal" data-bs-target="#exampleModal"><b>Sign Up Now!</b></a>
-				<a href="#">Support</a>
-				<a href="./cart.html" class="shopping-cart-wrapper"><i data-feather="shopping-cart" class="shopping-cart"></i><span class="position-absolute bottom-50 end-0 translate-middle badge rounded-circle bg-danger p-2"><span class="visually-hidden"></span></span></a>
+				<a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">Support</a>
+				<a href="./cart.html" class="shopping-cart-wrapper" data-bs-toggle="tooltip" title="Red anxiety indicator, leading you to go closer to checkout"><i data-feather="shopping-cart" class="shopping-cart"></i><span class="position-absolute bottom-50 end-0 translate-middle badge rounded-circle bg-danger p-2"><span class="visually-hidden"></span></span></a>
 			</nav>
 		</div>
 
@@ -68,11 +68,11 @@
 				<div class="sn-wrapper">
 					<div class="sn-header d-flex align-items-center">
 						<div class="sn-header-wrapper-left d-flex align-items-center justify-content-center">
-							<p><b>
+							<p data-bs-toggle="tooltip" title="Notice giving illusion of care for security"><b>
 								We. Are. The. Best.
 							</b></p>
 						</div>
-						<div class="sn-header-wrapper-right d-flex align-items-center justify-content-center">
+						<div class="sn-header-wrapper-right d-flex align-items-center justify-content-center" data-bs-toggle="tooltip" title="Statements without proof to back them up">
 							<i data-feather="lock"></i>
 							<p>This lock means our site is secure</p>
 							<div>|</div>
@@ -85,7 +85,7 @@
 					</div>
 					<div class="sn-body d-flex align-items-center">
 						<div class="sn-body-wrapper-left d-flex align-items-center justify-content-center">
-							<p>
+							<p data-bs-toggle="tooltip" title="Putting the resposibility on customers to take care of credential leak aftermath">
 								<b>WARNING:</b> You <b>WILL</b> get shady messages from unknown numbers, this is the fault of our security!
 							</p>
 						</div>
@@ -95,7 +95,7 @@
 				</div>
 			</div>
 
-			<div class="alert-wrapper">
+			<div class="alert-wrapper" data-bs-toggle="tooltip" title="Giant red header giving an illusion of handpicked products">
 				<div class="alert">
 					<h4><i><b>Top Picks!</b></i></h4>
 				</div>
@@ -110,22 +110,22 @@
 							<div class="slide-wrapper">
 								<div class="slide">
 									<div class="slide-top">
-										<img src="./assets/img/cat.jpg" width="200" height="200" alt="cat">
+										<img src="./assets/img/cat.jpg" width="200" height="200" alt="cat" data-bs-toggle="tooltip" title="Fake/non-representative image of product">
 									</div>
 									<div class="slide-bot">
 										<div class="slide-header">
 											<h3 class="price" data-bs-toggle="tooltip" title="Visual hierarchy leading to notice low price"><b>1.24$</b></h3>
-											<p class="sold">12k+ sold!</p>
+											<p class="sold" data-bs-toggle="tooltip" title="Artifical and arbitrary numbers">12k+ sold!</p>
 										</div>
 										<div class="slide-mid">
-											<p class="rrp">RRP 999.99$</p>
-											<p class="trust">(trust us:))</p>
+											<p class="rrp" data-bs-toggle="tooltip" title="Artifical and arbitrary numbers">RRP 999.99$</p>
+											<p class="trust" data-bs-toggle="tooltip" title="Insert unreadable legal explanation here">(trust us:))</p>
 										</div>
 										<div class="slide-body">
-											<div class="slide-stars">
+											<div class="slide-stars" data-bs-toggle="tooltip" title="Unreliable rating system">
 												<i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i>
 											</div>
-											<p class="r-amount">2k+</p>
+											<p class="r-amount" data-bs-toggle="tooltip" title="Ratings submitted by artificial customers">2k+</p>
 										</div>
 									</div>
 								</div>
@@ -138,7 +138,7 @@
 			<!-- SPLIDE END -->
 
 			<div class="landing-header mt-5 mb-5">
-				<h3><b>WE KNOW WHAT YOU ARE INTERESTED IN</b></h3>
+				<h3 data-bs-toggle="tooltip" title="GDPR infringement bordering telemetry, resulting in creepy suggestion algorithm"><b>WE KNOW WHAT YOU ARE INTERESTED IN</b></h3>
 			</div>
 
 			<div class="list list-flex" id="items">
@@ -148,26 +148,26 @@
 				<div class="slide-wrapper" data-id="1">
 					<div class="slide-list">
 						<div class="slide-top">
-							<img src="./assets/img/cat.jpg" height="200" alt="cat" class="image">
+							<img src="./assets/img/cat.jpg" height="200" alt="cat" class="image" data-bs-toggle="tooltip" title="Fake/non-representative image of product">
 
 							<div class="slide-desc-wrapper">
-								<p class="slide-desc">I'm a poor little kitty, please purchase me...</p>
+								<p class="slide-desc" data-bs-toggle="tooltip" title="Long name used as tags to artifically inflate SEO">I'm a poor little kitty, please purchase me...</p>
 							</div>
 						</div>
 						<div class="slide-bot">
 							<div class="slide-header">
 								<h3 class="price" data-bs-toggle="tooltip" title="Visual hierarchy leading to notice low price"><b>1.24$</b></h3>
-								<p class="sold">12k+ sold!</p>
+								<p class="sold" data-bs-toggle="tooltip" title="Artifical and arbitrary numbers">12k+ sold!</p>
 							</div>
 							<div class="slide-mid">
-								<p class="rrp">RRP 999.99$</p>
-								<p class="trust">(trust us:))</p>
+								<p class="rrp" data-bs-toggle="tooltip" title="Artifical and arbitrary numbers">RRP 999.99$</p>
+								<p class="trust" data-bs-toggle="tooltip" title="Insert unreadable legal explanation here">(trust us:))</p>
 							</div>
 							<div class="slide-body">
-								<div class="slide-stars">
+								<div class="slide-stars" data-bs-toggle="tooltip" title="Unreliable rating system">
 									<i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i>
 								</div>
-								<p class="r-amount">2k+</p>
+								<p class="r-amount" data-bs-toggle="tooltip" title="Ratings submitted by artificial customers">2k+</p>
 							</div>
 						</div>
 					</div>
