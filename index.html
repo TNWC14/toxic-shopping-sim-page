@@ -22,11 +22,33 @@
 					<input type="search" class="search" placeholder="Can't find what you need?" id="search-field">
 					<a href="#" class="sort" data-sort="slide-desc"><i data-feather="search" class="search-icon"></i></a>
 				</div>
-				<a href="#" class="sign-up-now"><b>Sign Up Now!</b></a>
+				<a href="#" class="sign-up-now" data-bs-toggle="modal" data-bs-target="#exampleModal"><b>Sign Up Now!</b></a>
 				<a href="#">Support</a>
 				<a href="./cart.html" class="shopping-cart-wrapper"><i data-feather="shopping-cart" class="shopping-cart"></i><span class="position-absolute bottom-50 end-0 translate-middle badge rounded-circle bg-danger p-2"><span class="visually-hidden"></span></span></a>
 			</nav>
 		</div>
+
+		<!-- MODAL vvvv -->
+
+		<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+					</div>
+					<div class="modal-body">
+						...
+					</div>
+					<div class="modal-footer">
+						<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+						<button type="button" class="btn btn-primary">Save changes</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- CONTENT vvvv  -->
 
 		<div class="content-wrapper">
 
@@ -464,6 +486,11 @@
 			var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
 				return new bootstrap.Popover(popoverTriggerEl)
 			})
+		</script>
+		<script>
+			$(document).ready(function(){
+				$('#exampleModal').modal('show');
+			});
 		</script>
 	</body>
 </html>
