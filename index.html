@@ -34,7 +34,7 @@
 			<div class="modal-dialog">
 				<div class="modal-content">
 					<div class="modal-header">
-						<h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+						<h1 class="modal-title fs-5" id="exampleModalLabel"><b>What this simulation is about</b></h1>
 						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
 					</div>
 					<div class="modal-body">
@@ -42,7 +42,7 @@
 					</div>
 					<div class="modal-footer">
 						<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-						<button type="button" class="btn btn-primary">Save changes</button>
+						<button type="button" class="btn btn-primary" data-bs-dismiss="modal">Save changes</button>
 					</div>
 				</div>
 			</div>
@@ -54,13 +54,13 @@
 
 			<div class="ab-wrapper">
 				<nav class="annoy-bar">
-					<a href="#" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-content="Bottom popover">1 Minute Shipping!</a>
+					<a href="#" data-bs-toggle="tooltip" title="Absurdly simplified shipping times">1 Minute Shipping!</a>
 					<div class="ab-div">|</div>
-					<a href="#">The Feds Are Onto Us!</a>
+					<a href="#" data-bs-toggle="tooltip" title="Enacting FOMO by appealing to authority">The Feds Are Onto Us!</a>
 					<div class="ab-div">|</div>
-					<a href="#">Download Our Legit App!</a>
+					<a href="#" data-bs-toggle="tooltip" title="Advertising an easier way to harvest user data">Download Our Legit App!</a>
 					<div class="ab-div">|</div>
-					<a href="#"><img src="./assets/img/cat.jpg" width="360" height="60" alt="cat banner" class="ad-banner" style="border-radius: 12px;"></a>
+					<a href="#" data-bs-toggle="tooltip" title="Banner ads everywhere"><img src="./assets/img/banner.jpg" width="360" height="60" alt="cat banner" class="ad-banner" style="border-radius: 12px;"></a>
 				</nav>
 			</div>
 
@@ -97,13 +97,15 @@
 
 			<div class="alert-wrapper">
 				<div class="alert">
-					<h5><i><b>Top Picks!</b></i></h5>
+					<h4><i><b>Top Picks!</b></i></h4>
 				</div>
 			</div>
 
+			<!-- SPLIDE START -->
 			<div class="splide" role="group" aria-label="Splide Basic HTML Example">
 				<div class="splide__track">
 					<div class="splide__list">
+						<!-- SLIDE -->
 						<div class="splide__slide">
 							<div class="slide-wrapper">
 								<div class="slide">
@@ -112,7 +114,7 @@
 									</div>
 									<div class="slide-bot">
 										<div class="slide-header">
-											<h3 class="price">1.24$</h3>
+											<h3 class="price" data-bs-toggle="tooltip" title="Visual hierarchy leading to notice low price"><b>1.24$</b></h3>
 											<p class="sold">12k+ sold!</p>
 										</div>
 										<div class="slide-mid">
@@ -129,9 +131,11 @@
 								</div>
 							</div>
 						</div>
+						<!-- SLIDE -->
 					</div>
 				</div>
 			</div>
+			<!-- SPLIDE END -->
 
 			<div class="landing-header mt-5 mb-5">
 				<h3><b>WE KNOW WHAT YOU ARE INTERESTED IN</b></h3>
@@ -152,167 +156,7 @@
 						</div>
 						<div class="slide-bot">
 							<div class="slide-header">
-								<h3 class="price">1.24$</h3>
-								<p class="sold">12k+ sold!</p>
-							</div>
-							<div class="slide-mid">
-								<p class="rrp">RRP 999.99$</p>
-								<p class="trust">(trust us:))</p>
-							</div>
-							<div class="slide-body">
-								<div class="slide-stars">
-									<i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i>
-								</div>
-								<p class="r-amount">2k+</p>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<!-- END OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<!-- START OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<div class="slide-wrapper" data-id="1">
-					<div class="slide-list">
-						<div class="slide-top">
-							<img src="./assets/img/cat.jpg" height="200" alt="cat" class="image">
-
-							<div class="slide-desc-wrapper">
-								<p class="slide-desc">I'm a poor little kitty, please purchase me...</p>
-							</div>
-						</div>
-						<div class="slide-bot">
-							<div class="slide-header">
-								<h3 class="price">1.24$</h3>
-								<p class="sold">12k+ sold!</p>
-							</div>
-							<div class="slide-mid">
-								<p class="rrp">RRP 999.99$</p>
-								<p class="trust">(trust us:))</p>
-							</div>
-							<div class="slide-body">
-								<div class="slide-stars">
-									<i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i>
-								</div>
-								<p class="r-amount">2k+</p>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<!-- END OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<!-- START OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<div class="slide-wrapper" data-id="1">
-					<div class="slide-list">
-						<div class="slide-top">
-							<img src="./assets/img/cat.jpg" height="200" alt="cat" class="image">
-
-							<div class="slide-desc-wrapper">
-								<p class="slide-desc">I'm a poor little kitty, please purchase me...</p>
-							</div>
-						</div>
-						<div class="slide-bot">
-							<div class="slide-header">
-								<h3 class="price">1.24$</h3>
-								<p class="sold">12k+ sold!</p>
-							</div>
-							<div class="slide-mid">
-								<p class="rrp">RRP 999.99$</p>
-								<p class="trust">(trust us:))</p>
-							</div>
-							<div class="slide-body">
-								<div class="slide-stars">
-									<i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i>
-								</div>
-								<p class="r-amount">2k+</p>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<!-- END OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<!-- START OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<div class="slide-wrapper" data-id="1">
-					<div class="slide-list">
-						<div class="slide-top">
-							<img src="./assets/img/cat.jpg" height="200" alt="cat" class="image">
-
-							<div class="slide-desc-wrapper">
-								<p class="slide-desc">I'm a poor little kitty, please purchase me...</p>
-							</div>
-						</div>
-						<div class="slide-bot">
-							<div class="slide-header">
-								<h3 class="price">1.24$</h3>
-								<p class="sold">12k+ sold!</p>
-							</div>
-							<div class="slide-mid">
-								<p class="rrp">RRP 999.99$</p>
-								<p class="trust">(trust us:))</p>
-							</div>
-							<div class="slide-body">
-								<div class="slide-stars">
-									<i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i>
-								</div>
-								<p class="r-amount">2k+</p>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<!-- END OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<!-- START OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<div class="slide-wrapper" data-id="1">
-					<div class="slide-list">
-						<div class="slide-top">
-							<img src="./assets/img/cat.jpg" height="200" alt="cat" class="image">
-
-							<div class="slide-desc-wrapper">
-								<p class="slide-desc">I'm a poor little kitty, please purchase me...</p>
-							</div>
-						</div>
-						<div class="slide-bot">
-							<div class="slide-header">
-								<h3 class="price">1.24$</h3>
-								<p class="sold">12k+ sold!</p>
-							</div>
-							<div class="slide-mid">
-								<p class="rrp">RRP 999.99$</p>
-								<p class="trust">(trust us:))</p>
-							</div>
-							<div class="slide-body">
-								<div class="slide-stars">
-									<i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i><i data-feather="star"></i>
-								</div>
-								<p class="r-amount">2k+</p>
-							</div>
-						</div>
-					</div>
-				</div>
-
-				<!-- END OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<!-- START OF SLIDE, COPY PASTE TO MAKE MORE -->
-
-				<div class="slide-wrapper" data-id="1">
-					<div class="slide-list">
-						<div class="slide-top">
-							<img src="./assets/img/cat.jpg" height="200" alt="cat" class="image">
-
-							<div class="slide-desc-wrapper">
-								<p class="slide-desc">I'm a poor little kitty, please purchase me...</p>
-							</div>
-						</div>
-						<div class="slide-bot">
-							<div class="slide-header">
-								<h3 class="price">1.24$</h3>
+								<h3 class="price" data-bs-toggle="tooltip" title="Visual hierarchy leading to notice low price"><b>1.24$</b></h3>
 								<p class="sold">12k+ sold!</p>
 							</div>
 							<div class="slide-mid">
@@ -486,6 +330,8 @@
 			var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
 				return new bootstrap.Popover(popoverTriggerEl)
 			})
+		const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+		const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
 		</script>
 		<script>
 			$(document).ready(function(){
