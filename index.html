@@ -31,11 +31,10 @@
 		<!-- MODAL vvvv -->
 
 		<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-			<div class="modal-dialog">
+			<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
 				<div class="modal-content">
 					<div class="modal-header">
 						<h1 class="modal-title fs-5" id="exampleModalLabel"><b>What this simulation is about</b></h1>
-						<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
 					</div>
 					<div class="modal-body">
 						...
@@ -43,6 +42,30 @@
 					<div class="modal-footer">
 						<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
 						<button type="button" class="btn btn-primary" data-bs-dismiss="modal">Save changes</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- AUTO-MODAL vvvv -->
+
+		<div class="modal fade" id="autoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+			<div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+				<div class="modal-content">
+					<div class="modal-header">
+						<img src="./assets/svg/logo-hor.svg" alt="" width="150">
+					</div>
+					<div class="modal-header">
+						<h4 class="modal-title fs-3" id="autoModalLabel"><b>LET'S GO SHOPPING!</b></h4>
+					</div>
+					<div class="modal-body fs-5">
+						Explore the store, find something you <em>like</em> and decide whether it’s worth buying.
+					</div>
+					<div class="modal-body blockquote-footer text-secondary fs-9">
+						This is a simulated shopping experience. No real money or personal payment information is required.
+					</div>
+					<div class="modal-footer flex">
+						<button type="button" class="btn btn-primary" data-bs-dismiss="modal" data-bs-toggle="tooltip" title="Hover on stuff to know how it's manipulating you into buying more than you need"><b>Start shopping >>></b></button>
 					</div>
 				</div>
 			</div>
@@ -69,7 +92,7 @@
 					<div class="sn-header d-flex align-items-center">
 						<div class="sn-header-wrapper-left d-flex align-items-center justify-content-center">
 							<p data-bs-toggle="tooltip" title="Notice giving illusion of care for security"><b>
-								We. Are. The. Best.
+								SECURITY NOTICE: We. Are. The. Best.
 							</b></p>
 						</div>
 						<div class="sn-header-wrapper-right d-flex align-items-center justify-content-center" data-bs-toggle="tooltip" title="Statements without proof to back them up">
@@ -275,6 +298,8 @@
 		<script src="https://unpkg.com/feather-icons"></script>
 		<script src="./js/list.js"></script>
 
+		<script src="https://code.jquery.com/jquery-4.1.0.slim.min.js" integrity="sha256-0zreENPUQQKIbGBKGJ6WF289jZz9S3Y63TURDQTChnc=" crossorigin="anonymous"></script>
+
 		<script>
 			feather.replace();
 		</script>
@@ -335,8 +360,9 @@
 		</script>
 		<script>
 			$(document).ready(function(){
-				$('#exampleModal').modal('show');
+				$('#autoModal').modal('show');
 			});
+		console.log("modal");
 		</script>
 	</body>
 </html>

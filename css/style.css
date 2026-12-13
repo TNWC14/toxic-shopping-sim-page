@@ -79,6 +79,19 @@
 p {
   margin-top: 1em;
 }
+
+/* bs modal */
+
+.modal-content {
+  padding: 1rem;
+  background-color: var(--bg-color-nav);
+  color: var(--text-color-light);
+}
+
+.modal-title {
+  color: var(--primary-color);
+}
+
 /* responsiveness */
 
 /* nav bar */
